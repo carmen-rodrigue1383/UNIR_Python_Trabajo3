@@ -4,7 +4,6 @@
 Este proyecto es un análisis de datos con numpy y pandas como parte del Trabajo 3 del "Curso de Programación en Python" en UNIR.
 
 - [Enunciado del ejercicio](./enunciado.md) 
-- [Solución](./solucion.md)
 
 ## Estructura
 ```
